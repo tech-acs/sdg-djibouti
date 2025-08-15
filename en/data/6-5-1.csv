@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2023,A,0,"Ministry of Agriculture, Water, Fisheries, Livestock and Fisheries Resources",ER_H2O_IWRMD,262,PT,2025-03-21T00:00:00,2023,24
+2023,A,0,"Ministry of Agriculture, Water, Fisheries, Livestock and Fisheries Resources",ER_H2O_IWRMD_EE,262,PT,2024-05-08T00:00:00,2023,26
+2023,A,0,"Ministry of Agriculture, Water, Fisheries, Livestock and Fisheries Resources",ER_H2O_IWRMD_FI,262,PT,2024-05-08T00:00:00,2023,10
+2023,A,0,"Ministry of Agriculture, Water, Fisheries, Livestock and Fisheries Resources",ER_H2O_IWRMD_IP,262,PT,2024-05-08T00:00:00,2023,20
+2023,A,0,"Ministry of Agriculture, Water, Fisheries, Livestock and Fisheries Resources",ER_H2O_IWRMD_MI,262,PT,2024-05-08T00:00:00,2023,38

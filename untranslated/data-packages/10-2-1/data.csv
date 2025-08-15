@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2002,A,0,Based on data from EDAM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,262,B50,PT,2025-08-11T00:00:00,2017,15.4
+2012,A,0,Based on data from EDAM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,262,B50,PT,2025-08-11T00:00:00,2017,18.9
+2013,A,0,Based on data from EDAM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,262,B50,PT,2025-08-11T00:00:00,2017,18.9
+2017,A,0,Based on data from EDAM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,262,B50,PT,2025-08-11T00:00:00,2017,17.1

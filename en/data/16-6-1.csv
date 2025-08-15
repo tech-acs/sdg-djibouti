@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,data provided by WB Economists,Public Expenditure and Financial Accountability (PEFA). Ministry of Finance (MoF).,GF_XPD_GBPC,262,PT,2025-03-20T00:00:00,2023,112.849
+2019,A,0,data provided by WB Economists,Public Expenditure and Financial Accountability (PEFA). Ministry of Finance (MoF).,GF_XPD_GBPC,262,PT,2025-03-20T00:00:00,2023,101.2101
+2020,A,0,data provided by WB Economists,Public Expenditure and Financial Accountability (PEFA). Ministry of Finance (MoF).,GF_XPD_GBPC,262,PT,2025-03-20T00:00:00,2023,109.6297
+2023,A,0,data provided by WB Economists,Public Expenditure and Financial Accountability (PEFA). Ministry of Finance (MoF).,GF_XPD_GBPC,262,PT,2025-03-20T00:00:00,2023,108.7088

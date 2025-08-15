@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Aged 5 and older.,ITU estimate.,IT_MOB_OWN,262,None,PT,2025-03-06T00:00:00,2023,56.3
+2019,A,0,Aged 5 and older.,ITU estimate.,IT_MOB_OWN,262,None,PT,2025-03-06T00:00:00,2023,66.7
+2020,A,0,Aged 5 and older.,ITU estimate.,IT_MOB_OWN,262,None,PT,2025-03-06T00:00:00,2023,70.3
+2021,A,0,Aged 5 and older.,ITU estimate.,IT_MOB_OWN,262,None,PT,2025-03-06T00:00:00,2023,73.4
+2022,A,0,Aged 5 and older.,ITU estimate.,IT_MOB_OWN,262,None,PT,2025-03-06T00:00:00,2023,73.6
+2023,A,0,Aged 5 and older.,ITU estimate.,IT_MOB_OWN,262,None,PT,2025-03-06T00:00:00,2023,74.2
+2017,A,0,Aged 5 and older.,Direction de la Statistique et des Etudes Démographiques,IT_MOB_OWN,262,F,PT,2025-03-06T00:00:00,2017,51.6
+2017,A,0,Aged 5 and older.,Direction de la Statistique et des Etudes Démographiques,IT_MOB_OWN,262,M,PT,2025-03-06T00:00:00,2017,61.3

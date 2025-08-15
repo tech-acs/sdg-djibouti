@@ -1,0 +1,24 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,262,None,None,None,PT,2025-03-15T00:00:00,2019,12.3
+2019,A,0,ILO estimates based on national sources,SI_COV_CHLD,262,None,Y0T14,None,PT,2025-03-15T00:00:00,2019,3.5
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_LMKT,262,None,None,None,PT,2025-04-29T00:00:00,2012,4.32677046139511
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_LMKT,262,None,None,Q1,PT,2025-04-29T00:00:00,2012,2.19500224253495
+2019,A,0,ILO estimates based on national sources,SI_COV_MATNL,262,F,Y15T49,None,PT,2025-03-15T00:00:00,2019,4.8
+2000,A,0,ILO estimates based on national sources,SI_COV_PENSN,262,None,Y_GE65,None,PT,2025-03-15T00:00:00,2019,10.0
+2002,A,0,ILO estimates based on national sources,SI_COV_PENSN,262,None,Y_GE65,None,PT,2025-03-15T00:00:00,2019,12.0
+2019,A,0,ILO estimates based on national sources,SI_COV_PENSN,262,None,Y_GE65,None,PT,2025-03-15T00:00:00,2019,14.2
+2019,A,0,ILO estimates based on national sources,SI_COV_POOR,262,None,None,None,PT,2025-03-15T00:00:00,2019,18.9
+2002,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,262,None,None,None,PT,2025-04-29T00:00:00,2012,2.8197486912029
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,262,None,None,None,PT,2025-04-29T00:00:00,2012,9.52545220283742
+2002,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,262,None,None,Q1,PT,2025-04-29T00:00:00,2012,2.36822416371687
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,262,None,None,Q1,PT,2025-04-29T00:00:00,2012,30.8282557262149
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCINS,262,None,None,None,PT,2025-04-29T00:00:00,2012,8.50192378981733
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCINS,262,None,None,Q1,PT,2025-04-29T00:00:00,2012,5.33148698049873
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,262,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,262,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,262,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,262,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,262,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,262,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_VULN,262,None,None,None,PT,2025-03-15T00:00:00,2019,4.6
+2019,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,262,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,15.1
